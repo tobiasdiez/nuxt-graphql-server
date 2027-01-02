@@ -270,8 +270,8 @@ importers:
         specifier: 2.0.3
         version: 2.0.3(@apollo/server@5.5.1(graphql@17.0.2)(supports-color@10.2.2))(crossws@0.3.5)(graphql-ws@6.4.1(crossws@0.3.5)(graphql@17.0.2)(ws@8.23.4))(graphql@17.0.2)(h3@1.15.11)
       '@graphql-tools/schema':
-        specifier: 11.0.8
-        version: 11.0.8(graphql@17.0.2)
+        specifier: 11.0.12
+        version: 11.0.12(graphql@17.0.2)
       graphql-subscriptions:
         specifier: 3.0.0
         version: 3.0.0(graphql@17.0.2)
@@ -1213,12 +1213,6 @@ packages:
 
   '@graphql-tools/schema@11.0.12':
     resolution: {integrity: sha512-I1B2zAmyI5Ib4x46vAjniixzLCjoYorsOPO1CtG9Xqnf47Gso2pD/seTFN/w3ywbKX19SULjx8e9RXbHGcbkOA==}
-    engines: {node: '>=22.18.0'}
-    peerDependencies:
-      graphql: ^16.0.0 || ^17.0.0
-
-  '@graphql-tools/schema@11.0.8':
-    resolution: {integrity: sha512-+LZYd+TpWUg/2CqvpJtSKA4O1CX5rMNv0ZUsUd4uGNPD07Q1Eq+/QDaZdXfP7vIm6K/mkiXt25mWc7zao3Mb7g==}
     engines: {node: '>=22.18.0'}
     peerDependencies:
       graphql: ^16.0.0 || ^17.0.0
@@ -6931,13 +6925,6 @@ snapshots:
       tslib: 2.9.1
 
   '@graphql-tools/schema@11.0.12(graphql@17.0.2)':
-    dependencies:
-      '@graphql-tools/merge': 10.0.12(graphql@17.0.2)
-      '@graphql-tools/utils': 13.2.4(graphql@17.0.2)
-      graphql: 17.0.2
-      tslib: 2.9.1
-
-  '@graphql-tools/schema@11.0.8(graphql@17.0.2)':
     dependencies:
       '@graphql-tools/merge': 10.0.12(graphql@17.0.2)
       '@graphql-tools/utils': 13.2.4(graphql@17.0.2)
